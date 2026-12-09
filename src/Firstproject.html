@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Responsive Personal Portfolio</title>
+        <link rel="stylesheet" href="./index.css">
+    </head>
+    <body>
+        <!--Navbar-->
+        <nav class="bg-purple-600 text-white p-4">
+            <div class="flex flex-col md:flex-row md:justify-between md:items-center gap-4">
+                <h1 class="text-2xl font-bold">SUCHARITHA</h1>
+                <div class="flex flex-col md:flex-row gap-4">
+                    <a href="#home" class="hover:text-black">Home</a>
+                    <a href="#about" class="hover:text-black">About</a>
+                    <a href="#skills" class="hover:text-black">Skills</a>
+                    <a href="#projects" class="hover:text-black">Projects</a>
+                    <a href="#contact" class="hover:text-black">Contact</a>
+                </div>
+            </div>
+        </nav>
+        <!--Hero Section-->
+        <section id="home" class="min-h-screen flex items-center justify-center text-center p-6">
+            <div>
+                <h2 class="text-3xl md:text-5xl font-bold">Hi,I'm Sucharitha👋</h2>
+                <p class="text-lg md:text-2xl mt-4">Aspiring Web Developer</p>
+                <button class="bg-purple-600 text-white px-6 py-6 py-3 rounded-xl mt-6 hover:bg-purple-800">View My Projects</button>
+            </div>
+        </section>
+        <section id="about"  class="p-6 md:p:12">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8">About Me</h2>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-8">
+                <img src="charitha.jpg.jpg" alt="My Profile Photo" class="w-64 h-64 object-cover rounded-full">
+                <div class="max-w-xl">
+                    <h3 class="text-2xl font-bold mb-4">I'm an Aspiring Web Developer</h3>
+                    <p class="text-gray-600 leading-7">
+                        Hello! I'm Sucharitha,a B.Tech student and aspiring web developer.I enjoy learning web technologies and building responsive and user-friendly websites.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!--Skills-->
+        <section id="skills" class="p-6 md:p-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8">My Skills</h2>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <!--HTML-->
+                <div class="bg-orange-400 w-full md:w-64 p-6 rounded-xl text-center shadow">
+                    <h3 class="text-xl font-bold">HTML</h3>
+                    <p class="mt-2">Building the structure of websites</p>
+                </div>
+                <!--CSS-->
+                <div class="bg-blue-400 w-full md:w-64 p-6 rounded-xl text-center shadow">
+                    <h3 class="text-xl font-bold">CSS</h3>
+                    <p class="mt-2">Designing and styling websites</p>
+                </div>
+                <!--Tailwind-->
+                <div class="bg-purple-400 w-full md:w-64 p-6 rounded-xl text-center shadow">
+                    <h3 class="text-xl font-bold">Tailwind CSS</h3>
+                    <p class="mt-2">
+                        Creating responsive layouts quickly
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!--Projects-->
+        <section id="projects" class="p-6 md:p-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8">My Projects</h2>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <div class="bg-orange-400 w-full md:w-64 p-6 rounded-xl shadow text-center">
+                    <h3 class="text-xl font-bold">Personal Portfolio</h3>
+                    <p class="mt-2">A Responsive portfolio website built using HTML and Tailwind CSS</p>
+                    <button class="bg-black text-white px-4 py-2 rounded-lg mt-4 hover:bg-gray-800">View Project</button>
+                </div>
+                <div class="bg-blue-400 w-full md:w-64 p-6 rounded-xl shadow text-center">
+                    <h3 class="text-xl font-bold">Birthday Website</h3>
+                    <p class="mt-2">A Creative Birthday website with photos, animations and a beautiful design.</p>
+                    <button class="bg-black text-white px-4 py-2 rounded-lg mt-4 hover:bg-gray-800">View Project</button>
+                </div>
+                <div class="bg-purple-400 w-full md:w-64 p-6 rounded-xl shadow text-center">
+                    <h3 class="text-xl font-bold">Responsive Landing Page</h3>
+                    <p class="mt-2">A Responsive Landing page designed for different screen sizes.</p>
+                    <button class="bg-black text-white px-4 py-2 rounded-lg mt-4 hover:bg-gray-800">View Project</button>
+                </div>
+            </div>
+        </section>
+        <!--Contact-->
+        <section id="contact" class="p-6 md:p-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8">Contact Me</h2>
+            <div class="max-w-xl mx-auto">
+                <label class="block font-bold mb-2">Name</label>
+                <input type="text" placeholder="Enter Your Name" class="w-full border p-3 rounded-lg mb-4">
+                <label class="block font-bold mb-2">Email</label>
+                <input type="email" placeholder="Enter your email" class="w-full border p-3 rounded-lg mb-4">
+                <label class="block font-bold mb-2">Message</label>
+                <textarea placeholder="Enter Your message" class="w-full border p-3 rounded-lg mb-4" rows="5"></textarea>
+                <button type="submit" class="bg-purple-600 text-white px-6 py-3 rounded-lg hover:bg-purple-800">Send Message</button>
+            </div>
+        </section>
+        <section>
+            <footer class="bg-gray-900 text-white p-6">
+                <div class="text-center">
+                    <h2 class="text-2xl font-bold">SUCHARITHA</h2>
+                    <p class="mt-2 text-gray-300">Aspiring Web Develover</p>
+                </div>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-4 mt-6">
+                    <a href="#home" class="hover:text-orange-400">Home</a>
+                    <a href="#about" class="hover:text-orange-400">About</a>
+                    <a href="#skills" class="hover:text-orange-400">Skills</a>
+                    <a href="#projects" class="hover:text-orange-400">Projects</a>
+                    <a href="#contact" class="hover:text-orange-400">Contact</a>
+                </div>
+                <p class="text-center text-gray-400 mt-6 text-sm">©2026 Sucharitha. All rights reserved.</p>
+            </footer>
+        </section>
+    </body>
+</html>
